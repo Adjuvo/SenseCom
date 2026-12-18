@@ -1,4 +1,4 @@
 {
-    "senseComVersion": "1.10.1",
+    "senseComVersion": "1.10.2",
     "branchName": "beta"
 }
